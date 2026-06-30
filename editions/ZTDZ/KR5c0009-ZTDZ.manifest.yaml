@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5c0009/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0009/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 太上說中斗大魁掌筭伏魔神咒經
+  date: '2015-08-29 00:16:39.172188'
+  source:
+    repository: kanripo
+    path: KR5c0009
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0009_000-ZTDZ.yaml, hash: 'sha256:e20d3068785edc12ed8aff319424bbd4b4882b7f3a361881c720121c98e9032e'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0009_000-ZTDZ.markers.yaml, hash: 'sha256:1797254fb6ecf4552114e064eb73908e15436ae9cca409f8b9781e100fc9c832'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0009_SJB_000-110356c
+    span:
+    - body
+    - 0
+    - 87
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:558c34c974f401833b3b8a58407e3c7867f321abbef99099c53ae0a678059b7d
